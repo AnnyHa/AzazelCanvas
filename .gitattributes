@@ -1,0 +1,5 @@
+# Build-RC18 verifies the exact installer template bytes, including CRLF.
+scripts/AzazelCanvas.iss -text
+*.ico binary
+*.png binary
+*.zip binary

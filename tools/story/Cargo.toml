@@ -1,0 +1,26 @@
+[package]
+name = "azazel-story"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(feature, values("desktop", "preview", "connected"))'] }
+
+[profile.dev]
+debug = 0
+debug-assertions = true
+incremental = false
+
+[dependencies]
+gpui-kit = { version = "=0.13.0", default-features = false, features = ["gpui-pre", "component", "assets"] }
+image = { version = "0.25", default-features = false, features = ["png"] }
+serde_json = "1"
+
+[target.'cfg(windows)'.dependencies]
+raw-window-handle = "=0.6.2"
+windows-sys = { version = "=0.61.2", features = ["Win32_UI_WindowsAndMessaging"] }
+
+[[bin]]
+name = "AzazelStory"
+path = "main.rs"

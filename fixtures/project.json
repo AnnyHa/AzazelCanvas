@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "targets": [
+    {
+      "target_id": "shared-loading",
+      "order": [
+        {"pack_id": "studio", "asset_id": "amber-horizon", "pack_version": "1"},
+        {"pack_id": "studio", "asset_id": "tidal-stripes", "pack_version": "1"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+#include <winver.h>
+
+// GPUI loads icon group 1 for the Windows window class.
+1 ICON "assets\\AzazelCanvas.ico"
+
+1 VERSIONINFO
+FILEVERSION APP_NUMBERS
+PRODUCTVERSION APP_NUMBERS
+FILEFLAGSMASK VS_FFI_FILEFLAGSMASK
+#if APP_PRERELEASE
+FILEFLAGS VS_FF_PRERELEASE
+#else
+FILEFLAGS 0
+#endif
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription", "Azazel Canvas"
+            VALUE "FileVersion", APP_VERSION
+            VALUE "InternalName", "AzazelCanvas"
+            VALUE "OriginalFilename", "AzazelCanvas.exe"
+            VALUE "ProductName", "Azazel Canvas"
+            VALUE "ProductVersion", APP_VERSION
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END
